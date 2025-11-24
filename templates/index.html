@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Diseño Colorido</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --c1: #ff9a9e;
+            --c2: #fad0c4;
+            --c3: #a18cd1;
+            --c4: #fbc2eb;
+            --c5: #8fd3f4;
+            --text-dark: #222;
+            --radius: 18px;
+            --shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--c1), var(--c3), var(--c5));
+            min-height: 100vh;
+            padding: 40px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box {
+            width: 650px;
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            border: 3px solid #ffffff50;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--c4), var(--c1));
+            padding: 45px 30px;
+            text-align: center;
+            color: #222;
+        }
+
+        .header h1 {
+            font-size: 2.1rem;
+            font-weight: 700;
+        }
+
+        .header p {
+            margin-top: 8px;
+            opacity: 0.8;
+        }
+
+        .form-section {
+            padding: 35px 30px;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            display: block;
+            color: #333;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #d0d0d0;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: 0.25s;
+            background: #fafafa;
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--c3);
+            box-shadow: 0 0 10px rgba(161,140,209,0.4);
+            background: #fff;
+            outline: none;
+        }
+
+        textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, var(--c5), var(--c3));
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, var(--c3), var(--c5));
+            transform: translateY(-3px);
+        }
+
+        .msg {
+            margin-top: 22px;
+            padding: 16px;
+            border-radius: 10px;
+            display: none;
+            font-weight: 600;
+        }
+
+        .msg.success {
+            background: #d9fcef;
+            border-left: 5px solid #34d399;
+            color: #065f46;
+        }
+
+        .msg.error {
+            background: #ffe1e1;
+            border-left: 5px solid #ef4444;
+            color: #9b1c1c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <div class="header">
+            <h1>Escríbenos</h1>
+            <p>Estamos aquí para ayudarte. Responderemos pronto.</p>
+        </div>
+
+        <div class="form-section">
+            <div id="alerta" class="msg"></div>
+
+            <form id="formContacto">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" required></textarea>
+                </div>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
+
